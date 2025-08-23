@@ -1,4 +1,5 @@
 const validPin = 12345;
+// add money features
 
 document.getElementById('add-money').addEventListener('click', function (event) {
   event.preventDefault();
@@ -74,6 +75,6 @@ document.getElementById('Withdraw-money').addEventListener('click', function (ev
   }
 
   // Calculate new balance and update it
-  const newAmount =  avaiableBalance - amount;
-  document.getElementById('availableBalance').innerText = newAmount;
+  const newAmount = avaiableBalance - amount;
+  document.getElementById('availabe-balance').innerText = newAmount;
 });
